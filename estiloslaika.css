@@ -1,0 +1,37 @@
+body {
+    background-color: rgb(254, 248, 248);
+}
+
+.carousel-indicators .custom-dot {
+    width: 14px !important;
+    height: 14px !important;
+    border-radius: 50% !important;
+    border: 2px solid #612d91 !important;
+    background-color: transparent !important;
+    opacity: 1 !important;
+    margin: 0 6px !important;
+    transition: background-color 0.3s ease;
+}
+
+
+.carousel-indicators .custom-dot.active {
+    background-color: #612d91 !important;
+}
+
+
+
+.carousel-indicators .promo-dot {
+    width: 14px !important;
+    height: 14px !important;
+    border-radius: 50% !important;
+    border: 2px solid #612d91 !important;
+    background-color: transparent !important;
+    opacity: 1 !important;
+    margin: 0 5px !important;
+    transition: background-color 0.3s ease;
+}
+
+
+.carousel-indicators .promo-dot.active {
+    background-color: #612d91 !important;
+}
